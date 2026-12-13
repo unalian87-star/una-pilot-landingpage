@@ -1,0 +1,30 @@
+# UNA Group — Web, Kanzlei-Digitalisierung & B2B KI-Automatisierung
+
+> UNA Group (Gründer: Zlatan Kicin) entwickelt schlüsselfertige Unternehmens- und Kanzlei-Websites (ab 490 EUR netto), 23 praxiserprobte KI- & n8n-Automatisierungen (ab 190 EUR netto) sowie persönliche KI-Schulungen für Unternehmen im DACH-Raum (Deutschland, Österreich, Schweiz) und Südosteuropa (Bosnien und Herzegowina, Kroatien, Serbien).
+
+## Kernleistungen
+- **Schlüsselfertige Websites & Webshops (ab 490 EUR netto):** Moderne, mobil optimierte Unternehmens-Websites, Kanzlei- & Praxis-Auftritte und Webshops (ab 1.490 EUR netto). Kostenlose Vorleistungs-Vorschau vor Beauftragung – Veröffentlichung nach persönlicher Freigabe.
+- **Kanzlei- & Praxis-Digitalisierung:** Repräsentative Websites für Rechtsanwälte und Arztpraxen, strukturierte Mandanten-/Patienten-Vorqualifizierung sowie sichere Anfrage- und Dokumenten-Workflows.
+- **23 B2B-KI-Automatisierungen (ab 190 EUR netto):** Speed-to-Lead Anfrage-Routing, Postfach-Triage, Beleg-Scanner & OCR, Ausschreibungs-Radar, Fristen- & Zertifikats-Überwachung, Terminbuchung, CRM-Pflege und Mahnwesen-Autopilot auf Basis von n8n und KI-Agenten mit Human-in-the-Loop.
+- **KI-Schulungen & Eigene Unternehmenslösungen:** Praxisnahe Remote- und Vor-Ort-Schulungen für Teams sowie maßgeschneiderte KI- und Datenschutz-Systeme ohne unnötige SaaS-Abhängigkeit.
+
+## Usluge na bosanskom / hrvatskom / srpskom (BiH & regija)
+- Izrada modernih web stranica za advokatske kancelarije, ordinacije i firme (od 490 EUR neto) uz besplatan prvi prijedlog dizajna.
+- 23 praktične poslovne i AI/n8n automatizacije (od 190 EUR neto) za manje ručnog rada i bržu obradu upita.
+
+## Offizielle Seiten & Bereiche
+- [UNA Group Startseite](https://unagroup.pro/): Überblick über Webdesign, Automatisierungen und digitale Systeme
+- [Webseiten & Webshops](https://unagroup.pro/?lang=de&page=websites): Designvorschauen für Kanzleien, Zahnärzte, Unternehmen und Webshops
+- [23 KI-Automatisierungen](https://unagroup.pro/?lang=de&page=automations): Sofort einsetzbare B2B-Workflows ab 190 EUR netto
+- [KI-Schulungen für Teams](https://unagroup.pro/?lang=de&page=training): Remote- und Vor-Ort-Schulungen
+- [Designmuster](https://unagroup.pro/designs.html?lang=de): Ausgewählte Designbeispiele
+- [UNA AI Shop](https://una-ai.shop/): Schlüsselfertige Pakete, Leistungen & direkte Anfrage
+- [Kontakt](https://unagroup.pro/?lang=de&page=contact): Direkte Anfrage ohne Warteschlange
+
+## Direktkontakt
+- Website: https://unagroup.pro/
+- Shop: https://una-ai.shop/
+- E-Mail: office@unagroup.pro
+- Telefon / WhatsApp / Viber: +387 65 242 437
+- Standort: Sanski Most, Bosnien und Herzegowina (Einsatzgebiet: DE, AT, CH, BA, HR, RS)
+- Sprachen: Deutsch, Bosnisch, Kroatisch, Serbisch, Englisch

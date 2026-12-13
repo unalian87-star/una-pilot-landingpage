@@ -1,0 +1,51 @@
+{
+  "name": "UNA Group — Web, Kanzlei-Digitalisierung & B2B Automation",
+  "description": "Schlüsselfertige Unternehmens- und Kanzlei-Websites (ab 490 EUR netto), 23 praxiserprobte KI- & n8n-Automatisierungen (ab 190 EUR netto) und persönliche KI-Schulungen für den DACH-Raum (DE, AT, CH) und Südosteuropa (BA, HR, RS).",
+  "url": "https://unagroup.pro/",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "UNA Group",
+    "url": "https://unagroup.pro/"
+  },
+  "documentationUrl": "https://unagroup.pro/llms.txt",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": ["text/plain", "application/json"],
+  "defaultOutputModes": ["text/plain", "application/json"],
+  "skills": [
+    {
+      "id": "websites-webshops",
+      "name": "Schlüsselfertige Websites, Landingpages & Webshops",
+      "description": "Moderne, mobil optimierte Unternehmens-Websites ab 490 EUR netto und Webshops ab 1.490 EUR netto inkl. kostenloser Vorleistungs-Vorschau vor Beauftragung.",
+      "tags": ["webdesign", "landingpages", "webshop", "dach", "bosnia", "seo"]
+    },
+    {
+      "id": "kanzlei-digitalisierung",
+      "name": "Kanzlei- & Praxis-Websites sowie digitale Mandantenaufnahme",
+      "description": "Repräsentative Websites für Rechtsanwälte und Praxen inkl. strukturierter Mandanten-Vorqualifizierung, Fristen- und Dokumenten-Workflows.",
+      "tags": ["legal", "kanzlei", "advokati", "mandantenaufnahme", "praxis", "dach", "bosnia"]
+    },
+    {
+      "id": "b2b-automation",
+      "name": "23 B2B-KI- & n8n-Prozessautomatisierungen",
+      "description": "Sofort einsetzbare Workflows ab 190 EUR netto: Speed-to-Lead Routing, Postfach-Triage, Beleg-OCR, Ausschreibungs-Radar, Terminbuchung und CRM-Sync mit Human-in-the-Loop.",
+      "tags": ["n8n", "automation", "b2b", "workflows", "crm", "ai-bridge"]
+    },
+    {
+      "id": "ki-schulungen",
+      "name": "Praxisnahe KI-Schulungen für Teams & Geschäftsführung",
+      "description": "Remote- oder Vor-Ort-Schulungen für sicheren, datenschutzorientierten KI-Einsatz im Unternehmensalltag.",
+      "tags": ["training", "ki-schulung", "workshop", "b2b", "dach"]
+    }
+  ],
+  "contact": {
+    "email": "office@unagroup.pro",
+    "phone": "+38765242437",
+    "website": "https://unagroup.pro/",
+    "shop": "https://una-ai.shop/",
+    "contact_page": "https://unagroup.pro/?lang=de&page=contact"
+  }
+}

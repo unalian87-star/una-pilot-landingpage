@@ -1,0 +1,29 @@
+# UNA Group — robots.txt (Google, Bing & AI Search friendly)
+# AI Directory: https://unagroup.pro/llms.txt
+# A2A Agent Card: https://unagroup.pro/.well-known/agent.json
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://unagroup.pro/sitemap.xml
