@@ -1,0 +1,9 @@
+# UNA AI Systeme
+
+> Öffentliche Angebotsübersicht von UNA Group auf una-ai.shop. Verfügbar auf Deutsch und Bosnisch.
+
+## Links
+
+- [Maschinenlesbare Angebotsübersicht](https://una-ai.shop/ai-briefing.json)
+- [Katalog auf Deutsch](https://una-ai.shop/?lang=de#catalog)
+- [Katalog auf Bosnisch](https://una-ai.shop/?lang=bs#catalog)
