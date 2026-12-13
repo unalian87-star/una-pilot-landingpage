@@ -1,0 +1,2 @@
+:HL["/p/_next/static/css/e2523dcb7d4b4124.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"kanzlei","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"dragan-tolimir","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"ShQ4h-BC_nyYgMOn_r70o"}
