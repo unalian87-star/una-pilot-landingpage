@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" width="1200" height="1500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#131f35"/>
+      <stop offset="100%" stop-color="#090e1a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#9e7b22"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#bg)"/>
+  <rect x="70" y="70" width="1060" height="1360" fill="none" stroke="url(#gold)" stroke-opacity="0.35" stroke-width="2"/>
+  <rect x="92" y="92" width="1016" height="1316" fill="none" stroke="url(#gold)" stroke-opacity="0.16" stroke-width="1"/>
+  <g transform="translate(600,640)" stroke="url(#gold)" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+    <line x1="0" y1="-150" x2="0" y2="150"/>
+    <line x1="-130" y1="-95" x2="130" y2="-95"/>
+    <path d="M-130,-95 L-175,15 Q-130,45 -85,15 Z"/>
+    <path d="M130,-95 L85,15 Q130,45 175,15 Z"/>
+    <line x1="-75" y1="150" x2="75" y2="150"/>
+    <circle cx="0" cy="-165" r="14"/>
+  </g>
+  <text x="600" y="910" text-anchor="middle" fill="#e5d3a1" font-family="Georgia, serif" font-size="36" letter-spacing="6">ADVOKATSKA KANCELARIJA</text>
+  <text x="600" y="965" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="22" letter-spacing="3">PRIVATNI PREGLED PROFILA · BIH</text>
+</svg>
