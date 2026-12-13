@@ -5,7 +5,7 @@ const validLang = v => ['de','bs'].includes(v);
 let savedLang; try { savedLang = localStorage.getItem('una-lang'); } catch {}
 let lang = validLang(params.get('lang')) ? params.get('lang') : validLang(savedLang) ? savedLang : 'de';
 const initialChoice = !validLang(params.get('lang')) && !validLang(savedLang);
-const phone = '38765242437', email = 'co@una-AI.cloud', office = 'office@unaGroup.pro';
+const phone = '38765242437', email = 'office@unagroup.pro', office = 'office@unaGroup.pro';
 let category = ['law','dental','business','shop'].includes(params.get('category')) ? params.get('category') : 'law';
 let style = params.get('style') === '2' ? 1 : 0;
 let pack = category === 'shop' ? 'shop' : 'start';
@@ -269,6 +269,6 @@ if(lang==='bs'&&params.get('page')==='perspective')document.title='UNA — Moj p
 
 /* Replace legacy catalogue placeholders with genuine information links. */
 const unaProviderLinks={"n8n Cloud":"https://n8n.io/","Google Workspace":"https://workspace.google.com/","ElevenLabs / Vapi":"https://elevenlabs.io/","Pipedrive / ActiveCampaign":"https://www.pipedrive.com/","ProtonMail / ProtonVPN":"https://proton.me/business","Adobe Acrobat Sign / DocuSign":"https://www.docusign.com/","Make.com":"https://www.make.com/","Airtable":"https://www.airtable.com/","OpenAI API / Anthropic Claude API":"https://platform.openai.com/","v0.dev / Vercel":"https://vercel.com/","Calendly / tidycal":"https://calendly.com/","Metricool":"https://metricool.com/","Supabase":"https://supabase.com/","GitHub":"https://github.com/","Notion":"https://www.notion.com/","Microsoft Copilot":"https://www.microsoft.com/microsoft-copilot","Google Gemini":"https://gemini.google.com/","Canva":"https://www.canva.com/","Descript":"https://www.descript.com/","Zapier":"https://zapier.com/","Claude":"https://claude.ai/","ChatGPT":"https://chatgpt.com/"};
-function repairLegacyLinks(){document.querySelectorAll(".offer-affiliate").forEach(a=>{const name=a.closest("article")?.querySelector("h3")?.textContent;const destination=unaProviderLinks[name];if(a.getAttribute("href")!=="#")return;a.href=destination||("mailto:co@una-AI.cloud?subject="+encodeURIComponent(name||"Software-Anfrage"));a.textContent=lang==="bs"?"Informacije o softveru":"Informationen zur Software";if(destination){a.target="_blank";a.rel="noopener noreferrer";}});}
+function repairLegacyLinks(){document.querySelectorAll(".offer-affiliate").forEach(a=>{const name=a.closest("article")?.querySelector("h3")?.textContent;const destination=unaProviderLinks[name];if(a.getAttribute("href")!=="#")return;a.href=destination||("mailto:office@unagroup.pro?subject="+encodeURIComponent(name||"Software-Anfrage"));a.textContent=lang==="bs"?"Informacije o softveru":"Informationen zur Software";if(destination){a.target="_blank";a.rel="noopener noreferrer";}});}
 repairLegacyLinks();new MutationObserver(repairLegacyLinks).observe(document.querySelector("#app"),{childList:true,subtree:true});
 
