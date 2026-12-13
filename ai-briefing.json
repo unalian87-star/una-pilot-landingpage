@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "name": "UNA AI Systeme",
+  "provider": "UNA Group",
+  "website": "https://una-ai.shop/",
+  "languages": [
+    "de",
+    "bs"
+  ],
+  "official_contact": "office@unagroup.pro",
+  "catalog": {
+    "de": "https://una-ai.shop/?lang=de#catalog",
+    "bs": "https://una-ai.shop/?lang=bs#catalog",
+    "categories": [
+      {
+        "id": "websites",
+        "de": "Websites und Shops",
+        "bs": "Web stranice i shopovi"
+      },
+      {
+        "id": "automations",
+        "de": "Automatisierungen",
+        "bs": "Automatizacije"
+      },
+      {
+        "id": "software",
+        "de": "Software",
+        "bs": "Softver"
+      },
+      {
+        "id": "training",
+        "de": "KI und Schulungen",
+        "bs": "AI i obuke"
+      },
+      {
+        "id": "services",
+        "de": "Service und Lösungen",
+        "bs": "Usluge i rješenja"
+      }
+    ]
+  },
+  "links": {
+    "automations": "https://una-ai.shop/automations.html?lang=de",
+    "designs": "https://una-ai.shop/designs.html?lang=de"
+  },
+  "scope": {
+    "de": "Öffentliche Angebotsübersicht. Individuelle Preise und Leistungen werden separat vereinbart. Keine Bestellung oder Nachrichtenübermittlung.",
+    "bs": "Javni pregled ponude. Pojedinačne cijene i usluge dogovaraju se zasebno. Nema naručivanja niti slanja poruka."
+  }
+}
