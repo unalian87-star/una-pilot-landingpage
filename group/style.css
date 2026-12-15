@@ -53,3 +53,6 @@ body{background:#111827;color:#f8fafc;font-family:Inter,ui-sans-serif,system-ui,
 }
 .gate-options small { color: #93c5fd !important; }
 
+
+/* UNA Kontaktabstaende 2026-12-15 */
+.footer{gap:18px 28px;flex-wrap:wrap}.footer>span{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 10px}.footer a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}.special-footer>div{display:flex;flex-wrap:wrap;gap:16px 26px}.special-footer a{min-height:44px;display:inline-flex;align-items:center;overflow-wrap:anywhere}
