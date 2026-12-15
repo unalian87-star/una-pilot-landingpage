@@ -1,8 +1,8 @@
 (function () {
   'use strict';
 
-  const PHONE = '+387 65 242 437';
-  const EMAIL = 'office@unagroup.pro';
+  const PHONE = 'Telefon / WhatsApp einsetzen';
+  const EMAIL = 'E-Mail des Betriebs einsetzen';
   const translations = {
     nav: {
       de: ['Start', 'Leistungen & Preise', 'Shop', 'Tuning & Performance', 'Schaden melden', 'UNA Konzept'],
@@ -177,17 +177,17 @@
     document.body.classList.add('muster-kinetic');
     const topline = document.createElement('div');
     topline.className = 'muster-topline';
-    topline.innerHTML = '<div class="wrap"><span><strong>UNA AI SHOP</strong> · Musterseite / Kinetic Interface</span><span>DE / RU · <a href="mailto:' + EMAIL + '">' + EMAIL + '</a></span></div>';
+    topline.innerHTML = '<div class="wrap"><span><strong>UNA AI SHOP</strong> · Musterseite / Kinetic Interface</span><span>DE / BS · Kontaktdaten des Betriebs einsetzen</span></div>';
     header.prepend(topline);
     const tools = document.createElement('div');
     tools.className = 'muster-tools';
-    tools.innerHTML = '<a class="muster-phone" href="tel:+38765242437" aria-label="UNA Group anrufen">☎ ' + PHONE + '</a><button class="muster-lang" type="button" data-lang="de" aria-pressed="true">DE</button><button class="muster-lang" type="button" data-lang="ru" aria-pressed="false">RU</button>';
+    tools.innerHTML = '<span class="muster-phone">☎ ' + PHONE + '</span><button class="muster-lang" type="button" data-lang="de" aria-pressed="true">DE</button><button class="muster-lang" type="button" data-lang="ru" aria-pressed="false">BS</button>';
     nav.appendChild(tools);
     document.querySelectorAll('.hero .hero-grid > div:first-child').forEach((heroCopy) => {
       if (heroCopy.querySelector('.muster-contact-card')) return;
       const card = document.createElement('div');
       card.className = 'muster-contact-card muster-signal';
-      card.innerHTML = '<b>Direkter Musterkontakt</b><a href="tel:+38765242437">☎ ' + PHONE + '</a><a href="mailto:' + EMAIL + '">✉ ' + EMAIL + '</a><span data-lang-note data-de="Für den jeweiligen Betrieb einfach austauschen." data-ru="Для конкретной мастерской данные легко заменить.">Für den jeweiligen Betrieb einfach austauschen.</span>';
+      card.innerHTML = '<b>Direkter Musterkontakt</b><span>☎ ' + PHONE + '</span><span>✉ ' + EMAIL + '</span><span data-lang-note data-de="Für den jeweiligen Betrieb einfach austauschen." data-ru="Für den jeweiligen Betrieb einfach austauschen.">Für den jeweiligen Betrieb einfach austauschen.</span>';
       heroCopy.appendChild(card);
     });
     document.querySelectorAll('.muster-lang').forEach((button) => button.addEventListener('click', () => applyLanguage(button.dataset.lang)));

@@ -79,7 +79,7 @@
     document.documentElement.lang = 'bs';
     map.forEach(([selector, value]) => set(selector, value));
     const topline = document.querySelector('.muster-topline .wrap span:last-child');
-    if (topline) topline.innerHTML = 'DE / BS · <a href="mailto:office@unagroup.pro">office@unagroup.pro</a>';
+    if (topline) topline.innerHTML = 'DE / BS · Podaci radionice se ovdje upisuju';
     const contact = document.querySelector('.muster-contact-card b');
     if (contact) contact.textContent = 'Direktan demo kontakt';
     const note = document.querySelector('[data-lang-note]');
@@ -113,7 +113,7 @@
     const plan = document.getElementById('request-plan');
     if (plan) plan.setAttribute('aria-label', 'Zatraži tuning plan');
     const phone = document.querySelector('.muster-phone');
-    if (phone) phone.setAttribute('aria-label', 'Pozovi UNA Group');
+    if (phone) phone.setAttribute('aria-label', 'Telefon / WhatsApp radionice');
     ['Crvena', 'Crna', 'Bijela', 'Plava', 'Zelena'].forEach((label, i) => {
       const swatch = document.querySelectorAll('[data-paint]')[i];
       if (swatch) swatch.setAttribute('aria-label', label);
@@ -130,7 +130,7 @@
     bsButton.setAttribute('aria-label', 'Bosanski');
     bsButton.addEventListener('click', applyBosnian);
     const topline = document.querySelector('.muster-topline .wrap span:last-child');
-    if (topline) topline.innerHTML = 'DE / BS · <a href="mailto:office@unagroup.pro">office@unagroup.pro</a>';
+    if (topline) topline.innerHTML = 'DE / BS · Podaci radionice se ovdje upisuju';
     const saved = localStorage.getItem('una-muster-lang');
     const requested = new URLSearchParams(window.location.search).get('lang');
     if (saved === 'bs' || saved === 'ru' || requested === 'bs') applyBosnian();

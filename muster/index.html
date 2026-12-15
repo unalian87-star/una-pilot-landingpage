@@ -92,17 +92,18 @@
       .shop-explainer { display:grid; grid-template-columns:1fr .85fr; gap:18px; margin-top:18px; }.shop-path { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; overflow:hidden; border-radius:14px; background:var(--line); }.shop-step { min-height:164px; padding:19px; background:var(--ink); color:white; }.shop-step:nth-child(2),.shop-step:nth-child(4){background:#173244;}.shop-step b { display:block; margin:20px 0 7px; font-size:1rem; }.shop-step p { margin:0; color:#bdd0d3; font-size:.82rem; }.shop-step span { color:var(--lime); font-size:1.25rem; font-weight:900; }.shop-margin { padding:27px; border-radius:14px; background:var(--lime); }.shop-margin h3 { margin:7px 0 11px; font-size:1.45rem; letter-spacing:-.055em; }.shop-margin p { margin-bottom:0; font-size:.9rem; }.upload-field { display:block; padding:14px; border:2px dashed #78a998; border-radius:10px; background:#f6fffb; color:#285f50; font-size:.88rem; font-weight:800; cursor:pointer; }.upload-field small { display:block; margin-top:3px; color:#5d7775; font-weight:600; }.upload-field input { position:absolute; width:1px; height:1px; overflow:hidden; opacity:0; }
       @media (max-width:800px) { .shop-explainer,.shop-path { grid-template-columns:1fr; } }
     </style>
+    <link rel="stylesheet" href="muster-kinetic.css">
   </head>
   <body>
     <!-- TEMPLATE SETTINGS: change the data values below when copying this website. -->
     <script>
       const BUSINESS = {
-        name: "Musterbetrieb Karosserie & Lack",
-        shortName: "Musterbetrieb",
-        city: "Wien",
-        phone: "+43 1 234 56 78",
-        phoneLink: "+4312345678",
-        email: "hallo@musterbetrieb.at",
+        name: "Ihr Betrieb | Muster",
+        shortName: "Ihr Betrieb",
+        city: "Ihre Stadt",
+        phone: "Telefon / WhatsApp einsetzen",
+        phoneLink: "",
+        email: "E-Mail einsetzen",
         primaryService: "Karosserie & Lack",
         services: ["Spenglerei & Karosserie", "Autolackierung", "Unfallschäden", "Versicherungsabwicklung", "Smart Repair", "Fahrzeugaufbereitung"],
         commerce: [
@@ -168,7 +169,10 @@
     <script>
       document.title = `${BUSINESS.shortName} | ${BUSINESS.primaryService}`;
       document.querySelectorAll('[data-business]').forEach(el => el.textContent = BUSINESS[el.dataset.business] || '');
-      document.querySelectorAll('[data-phone-link]').forEach(el => el.href = `tel:${BUSINESS.phoneLink}`);
+      document.querySelectorAll('[data-phone-link]').forEach(el => {
+        if (BUSINESS.phoneLink) el.href = `tel:${BUSINESS.phoneLink}`;
+        else { el.removeAttribute('href'); el.setAttribute('aria-disabled', 'true'); }
+      });
       const descriptions = [
         'Instandsetzung nach Schäden, präzise Arbeiten und klare Beratung.',
         'Von der Ausbesserung bis zur Neulackierung – passend zum Fahrzeug.',
@@ -230,5 +234,6 @@
         '<a href="blueprint.html">UNA Konzept</a>'
       ].join('');
     </script>
+    <script src="muster-index.js?v=1" defer></script>
   </body>
 </html>
