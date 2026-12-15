@@ -156,6 +156,10 @@
     if (heroFloat) heroFloat.innerHTML = key === 'ru' ? 'Сохранить выбор<b>сразу к предложению</b>' : 'Auswahl speichern<b>direkt zum Angebot</b>';
     const contactLabel = document.querySelector('.muster-contact-card b');
     if (contactLabel) contactLabel.textContent = key === 'ru' ? 'Прямой демо-контакт' : 'Direkter Musterkontakt';
+    const navCta = document.querySelector('.button.dark');
+    if (navCta) navCta.textContent = key === 'ru' ? 'Настроить авто →' : 'Auto tunen →';
+    const modelNames = key === 'ru' ? ['BMW 3 / 4 серии', 'Mercedes C-Класс', 'Audi A4 / A5', 'Volkswagen Golf', 'Ваш автомобиль'] : ['BMW 3er / 4er', 'Mercedes C-Klasse', 'Audi A4 / A5', 'Volkswagen Golf', 'Ihr eigenes Fahrzeug'];
+    document.querySelectorAll('#car-model option').forEach((option, index) => { if (modelNames[index]) option.textContent = modelNames[index]; });
     document.querySelectorAll('.navlinks a').forEach((link, index) => {
       link.textContent = translations.nav[key][index] || link.textContent;
     });
