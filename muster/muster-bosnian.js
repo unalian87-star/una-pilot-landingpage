@@ -112,6 +112,12 @@
     if (previewModel && previewModel.textContent === 'BMW 3er / 4er') previewModel.textContent = 'BMW serija 3 / 4';
     const plan = document.getElementById('request-plan');
     if (plan) plan.setAttribute('aria-label', 'Zatraži tuning plan');
+    const phone = document.querySelector('.muster-phone');
+    if (phone) phone.setAttribute('aria-label', 'Pozovi UNA Group');
+    ['Crvena', 'Crna', 'Bijela', 'Plava', 'Zelena'].forEach((label, i) => {
+      const swatch = document.querySelectorAll('[data-paint]')[i];
+      if (swatch) swatch.setAttribute('aria-label', label);
+    });
     document.querySelectorAll('.muster-lang').forEach((button) => button.setAttribute('aria-pressed', button.dataset.lang === 'bs' ? 'true' : 'false'));
     localStorage.setItem('una-muster-lang', 'bs');
   }
@@ -126,7 +132,8 @@
     const topline = document.querySelector('.muster-topline .wrap span:last-child');
     if (topline) topline.innerHTML = 'DE / BS · <a href="mailto:office@unagroup.pro">office@unagroup.pro</a>';
     const saved = localStorage.getItem('una-muster-lang');
-    if (saved === 'bs' || saved === 'ru') applyBosnian();
+    const requested = new URLSearchParams(window.location.search).get('lang');
+    if (saved === 'bs' || saved === 'ru' || requested === 'bs') applyBosnian();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
