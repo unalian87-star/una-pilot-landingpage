@@ -45,8 +45,43 @@
       ['.final-card p', 'Der Kunde sieht sein Wunschfahrzeug, wählt Teile und gibt seine Anfrage ab. Der Betrieb bekommt nicht nur einen Interessenten, sondern eine klare Konfiguration, einen Warenkorb und einen möglichen Werkstatttermin.', 'Клиент видит будущий автомобиль, выбирает детали и отправляет заявку. Мастерская получает не просто интерес, а понятную конфигурацию, корзину и возможную дату визита.'],
       ['.final-card a', 'Tuning Studio ausprobieren →', 'Открыть тюнинг-студию →'],
       ['footer .foot span:first-child', 'MUSTERBETRIEB · Tuning Studio', 'ДЕМО-ПРЕДПРИЯТИЕ · Тюнинг-студия'],
-      ['footer .foot span:last-child', 'Visualisierung · Tuningteile · Einbau · UNA Partnerwege', 'Визуализация · тюнинг-детали · установка · партнёры UNA']
-    ]
+    ['footer .foot span:last-child', 'Visualisierung · Tuningteile · Einbau · UNA Partnerwege', 'Визуализация · тюнинг-детали · установка · партнёры UNA']
+  ],
+  lists: {
+    controls: {
+      de: ['1 · Fahrzeug wählen', '2 · Farbe / Folierung', '3 · Umbau wählen'],
+      ru: ['1 · Выбрать автомобиль', '2 · Цвет / плёнка', '3 · Выбрать переоборудование']
+    },
+    options: {
+      de: ['＋ Foto Ihres Fahrzeugs hochladen', '19-Zoll Performance-Felgen', 'Tieferlegung', 'Heckspoiler', 'Frontsplitter', 'Scheibentönung', 'Ihre Auswahl erscheint hier.'],
+      ru: ['＋ Загрузить фото автомобиля', '19-дюймовые диски Performance', 'Занижение', 'Задний спойлер', 'Передний сплиттер', 'Тонировка стёкол', 'Ваш выбор появится здесь.']
+    },
+    parts: {
+      ru: [
+        'Диски, шины, проставки, пружины, регулируемая подвеска и тормозные обновления — с визуализацией и установкой.',
+        'Полная оклейка, крыша, зеркала, тонировка, защитная плёнка и индивидуальный дизайн — своими силами или через партнёра.',
+        'Сплиттеры, спойлеры, диффузоры, пороги и обвесы как продажа деталей или полный проект.',
+        'Оптимизация мощности, проверка прошивки и удалённый партнёр: мастерская принимает заказ, а нужная экспертиза подключается автоматически.',
+        'Дооснащение, диагностика, камеры, датчики, свет, кодирование и цифровые обновления автомобиля.',
+        'LED, подсветка салона, руль, сиденья и интерьерные обновления для дополнительных покупок.',
+        'Клиент заказывает не только деталь, но сразу добавляет установку, покраску, оклейку или визит в мастерскую.',
+        'Если мастерская не выполняет работу сама, заказ не теряется: она координирует партнёра и получает согласованную долю.'
+      ]
+    },
+    lever: {
+      ru: [
+        ['Автостекло и сколы', 'Повреждение стекла становится отдельным партнёрским случаем: ремонт или замена, сопровождение клиента и следующий заказ.'],
+        ['Эксперт и страховой случай', 'Мастерская направляет клиента к подходящему эксперту и превращает сообщение о повреждении, оценку и ремонт в один понятный заказ.'],
+        ['Страхование и автопарки', 'Контакты со страховыми и автопарками создают постоянные заказы на кузов, стекло, шины и ремонт.'],
+        ['Утилизация автомобилей и детали', 'Автомобили и детали для разборки учитываются как отдельный поток. UNA координирует партнёров и дополнительные возможности дохода.'],
+        ['Партнёр по подменным авто', 'При длительном ремонте клиенту сразу предлагается автомобиль на замену. Партнёр даёт мобильность, мастерская получает долю.'],
+        ['Абонемент для автопарка', 'Такси и корпоративные автопарки получают фиксированный годовой пакет: сезонная замена шин, напоминания и приоритетная запись.'],
+        ['Сеть партнёров мастерской', 'Механика, детейлинг, электрика, шины, стекло, плёнка и тюнинг дополняют друг друга. Работа передаётся подходящему партнёру.'],
+        ['Передача оклейки', 'Каждый запрос на оклейку остаётся у мастерской: предложение, координация партнёра и контакт с клиентом идут по понятному процессу.'],
+        ['Повторный контакт и повторная покупка', 'После каждого заказа клиент получает подходящие напоминания: сезон шин, уход, обновления, отзыв и следующий сервис.']
+      ]
+    }
+  }
   };
 
   function setContent(selector, html) {
@@ -57,6 +92,70 @@
     const key = lang === 'ru' ? 'ru' : 'de';
     document.documentElement.lang = key;
     translations.blocks.forEach(([selector, de, ru]) => setContent(selector, key === 'ru' ? ru : de));
+    document.querySelectorAll('.control > b').forEach((node, index) => {
+      if (index < 3) node.textContent = translations.lists.controls[key][index];
+    });
+    const upload = document.querySelector('.upload');
+    if (upload) {
+      const input = upload.querySelector('input');
+      upload.textContent = translations.lists.options[key][0] + ' ';
+      if (input) upload.appendChild(input);
+    }
+    document.querySelectorAll('[data-option]').forEach((input, index) => {
+      const label = input.parentElement;
+      const text = translations.lists.options[key][index + 1];
+      if (label && text && label.lastChild) label.lastChild.textContent = ' ' + text;
+    });
+    const selected = document.getElementById('selected-options');
+    if (selected && !document.querySelector('[data-option]:checked')) selected.innerHTML = '<span>' + translations.lists.options[key][6] + '</span>';
+    document.querySelectorAll('.parts-grid .part p').forEach((node, index) => {
+      if (key === 'ru' && translations.lists.parts.ru[index]) node.textContent = translations.lists.parts.ru[index];
+    });
+    if (key === 'de') {
+      const originalParts = [
+        'Felgen, Reifen, Spurplatten, Federn, Gewindefahrwerk und Brems-Updates – mit Visualisierung und Einbau.',
+        'Vollfolierung, Dach, Spiegel, Tönung, Lackschutzfolie und individuelle Designs – selbst umgesetzt oder über Folierungs-Partner vermittelt.',
+        'Splitter, Spoiler, Diffusor, Seitenschweller und Anbauteile als Teileverkauf oder Komplett-Umbau.',
+        'Leistungsoptimierung, Kennfeld-Check und Remote-Partnerablauf: Der Betrieb nimmt den Auftrag an, das Spezialwissen wird über den passenden Tuningpartner organisiert.',
+        'Nachrüstung, Diagnose, Kameras, Sensorik, Licht, Codierung und digitale Fahrzeug-Updates als wachsender Technikbereich.',
+        'LED, Ambientebeleuchtung, Lenkrad, Sitz- und Innenraum-Upgrades für zusätzliche Warenkörbe.',
+        'Der Kunde bestellt nicht nur das Teil: Er bucht gleich Einbau, Lackierung, Folierung oder Werkstatttermin dazu.',
+        'Was der Betrieb nicht selbst ausführt, wird nicht verloren: Er koordiniert den Fachpartner, hält den Kunden und erhält seinen vereinbarten Anteil.'
+      ];
+      document.querySelectorAll('.parts-grid .part p').forEach((node, index) => { if (originalParts[index]) node.textContent = originalParts[index]; });
+    }
+    document.querySelectorAll('.lever-card').forEach((card, index) => {
+      if (key !== 'ru') return;
+      const entry = translations.lists.lever.ru[index];
+      if (!entry) return;
+      const heading = card.querySelector('h3');
+      const copy = card.querySelector('p');
+      if (heading) heading.textContent = entry[0];
+      if (copy) copy.textContent = entry[1];
+    });
+    if (key === 'de') {
+      const originalLever = [
+        ['Autoglas & Steinschlag', 'Ein Glasschaden wird als eigener Partnerfall aufgenommen: Reparatur oder Scheibentausch, Kundenbetreuung und vermittelter Folgeauftrag.'],
+        ['Gutachter & Schadenfälle', 'Der Betrieb kann den Kunden zum passenden Gutachterweg führen und aus Schadenmeldung, Begutachtung und Reparatur einen geordneten Auftrag machen.'],
+        ['Versicherung & Flotte', 'Versicherungs- und Flottenkontakte schaffen wiederkehrende Schaden-, Glas-, Reifen- und Karosserieaufträge statt Einzelkunden.'],
+        ['Fahrzeug-Verwertung & Teile', 'Verwertbare Altfahrzeuge und Teile werden als eigener Kreislauf erfasst. UNA koordiniert Partner, Teilewege und die zusätzliche Ertragschance über den Betrieb.'],
+        ['Ersatzwagen-Partner', 'Bei jedem längeren Werkstatttermin wird ein Ersatzwagen direkt angeboten. Der Partner liefert Mobilität, der Betrieb verdient am vermittelten Auftrag mit.'],
+        ['Flotten-Service-Abo', 'Taxi- und Firmenflotten erhalten einen fixen Jahresbetrag mit klaren Leistungen: Reifenwechsel, Erinnerungen, priorisierte Termine und planbare Betreuung.'],
+        ['Werkstatt-Partnernetz', 'Mechanik, Aufbereitung, Elektrik, Reifen, Glas, Folierung und Tuning ergänzen sich. Was der Betrieb nicht selbst macht, wird über passende Partner abgewickelt.'],
+        ['Folierung vermitteln', 'Jede Folierungsanfrage bleibt beim Betrieb: Angebot, Partnerkoordination und Kundenkontakt laufen über einen klaren Ablauf mit vereinbartem Anteil.'],
+        ['Nachfassen & Wiederkauf', 'Nach jedem Auftrag folgen passende Hinweise: Reifen-Saison, Pflege, Tuning-Upgrades, Bewertung und die nächste Service-Erinnerung.']
+      ];
+      document.querySelectorAll('.lever-card').forEach((card, index) => {
+        const entry = originalLever[index];
+        if (!entry) return;
+        card.querySelector('h3').textContent = entry[0];
+        card.querySelector('p').textContent = entry[1];
+      });
+    }
+    const heroFloat = document.querySelector('.hero-float');
+    if (heroFloat) heroFloat.innerHTML = key === 'ru' ? 'Сохранить выбор<b>сразу к предложению</b>' : 'Auswahl speichern<b>direkt zum Angebot</b>';
+    const contactLabel = document.querySelector('.muster-contact-card b');
+    if (contactLabel) contactLabel.textContent = key === 'ru' ? 'Прямой демо-контакт' : 'Direkter Musterkontakt';
     document.querySelectorAll('.navlinks a').forEach((link, index) => {
       link.textContent = translations.nav[key][index] || link.textContent;
     });
