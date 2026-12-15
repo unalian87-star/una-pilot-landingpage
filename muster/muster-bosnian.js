@@ -108,6 +108,10 @@
     });
     const models = ['BMW serija 3 / 4', 'Mercedes C-klasa', 'Audi A4 / A5', 'Volkswagen Golf', 'Vaše vozilo'];
     document.querySelectorAll('#car-model option').forEach((option, i) => { if (models[i]) option.textContent = models[i]; });
+    const previewModel = document.getElementById('preview-model');
+    if (previewModel && previewModel.textContent === 'BMW 3er / 4er') previewModel.textContent = 'BMW serija 3 / 4';
+    const plan = document.getElementById('request-plan');
+    if (plan) plan.setAttribute('aria-label', 'Zatraži tuning plan');
     document.querySelectorAll('.muster-lang').forEach((button) => button.setAttribute('aria-pressed', button.dataset.lang === 'bs' ? 'true' : 'false'));
     localStorage.setItem('una-muster-lang', 'bs');
   }
